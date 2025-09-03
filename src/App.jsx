@@ -71,8 +71,7 @@ function App() {
 									<div className="pdf-text">AICTE Scheme Document</div>
 								</div>
 							</a>
-							{/* <a href="/dummy pdf.pdf" target="_blank" rel="noopener noreferrer" className="pdf-link"> */}
-							<a href="#" rel="noopener noreferrer" className="pdf-link" target="_self">
+							<a href="/tender_document.pdf" target='_blank' rel="noopener noreferrer" className="pdf-link">
 								<div className="pdf-box">
 									<div className="pdf-icon">📄</div>
 									<div className="pdf-text">Call for Quotations - Tender Document for AICTE IDEA Lab Equipment Document (2025)</div>
